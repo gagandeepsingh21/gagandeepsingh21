@@ -16,7 +16,7 @@ I build scalable web applications and I'm sharpening my skills in data science a
 
 - 🏫 Systems developer at **Strathmore University**, building admissions and applicant management platforms
 - 🎓 Pursuing an **MSc in Data Science & Analytics**
-- 🧠 Exploring ML for NLP, medical imaging, and forecasting
+- 🧠 Exploring ML for NLP, and forecasting
 - 🔧 Comfortable across the stack: Spring Boot, Laravel, Vue, React, Next.js, FastAPI
 - 📫 Reach me at **[gagandeepgahir@gmail.com](mailto:gagandeepgahir@gmail.com)**
 
